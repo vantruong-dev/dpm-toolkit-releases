@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "date": "2026-12-11",
-  "url": "https://github.com/vantruong-dev/dpm-toolkit-releases/releases/tag/v1.1.1",
+  "url": "https://github.com/vantruong-dev/dpm-toolkit-releases/releases/tag/v1.1.2",
   "notes": [
-    "Sửa lỗi nút ↗ của \"Mở liên kết\" đè lên tên field của bảng chi tiết khi bật \"Tên trong ngoặc\"."
+    "Thông báo bản mới hiện ngay sau khi phát hành (trước đây có thể chậm tới 12 giờ nếu kiểm tra đúng lúc vừa phát hành)."
   ]
 }
