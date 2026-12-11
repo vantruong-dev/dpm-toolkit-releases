@@ -1,11 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "2026-12-11",
-  "url": "https://github.com/vantruong-dev/dpm-toolkit-releases/releases/tag/v1.1.0",
+  "url": "https://github.com/vantruong-dev/dpm-toolkit-releases/releases/tag/v1.1.1",
   "notes": [
-    "Nhóm \"Điền dữ liệu\": điền field bắt buộc / mọi field trống bằng giá trị mẫu, hoàn tác lần điền, lưu và nạp lại bộ giá trị của form.",
-    "Admin: Kiểm tra form (trùng / thiếu Field Code, field chưa đặt lên tab, tham chiếu hỏng) và Tìm field, trên mọi màn chỉnh sửa (form, chi tiết, subform...).",
-    "Phím tắt cho từng nút, bảng lệnh Ctrl+K, panel đổi kích thước được, sắp xếp / ẩn nút, trang Settings mới.",
-    "Tải danh sách field ra CSV; báo khi có bản mới. Bỏ nút Copy Authorization."
+    "Sửa lỗi nút ↗ của \"Mở liên kết\" đè lên tên field của bảng chi tiết khi bật \"Tên trong ngoặc\"."
   ]
 }
