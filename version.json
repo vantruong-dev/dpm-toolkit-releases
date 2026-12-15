@@ -1,10 +1,11 @@
 {
-  "version": "1.1.3",
-  "date": "2026-12-13",
-  "url": "https://github.com/vantruong-dev/dpm-toolkit-releases/releases/tag/v1.1.3",
+  "version": "1.2.0",
+  "date": "2026-12-15",
+  "url": "https://github.com/vantruong-dev/dpm-toolkit-releases/releases/tag/v1.2.0",
   "notes": [
-    "Danh mục dữ liệu nguồn và Số văn bản: tên field trên tiêu đề cột, giá trị gốc trong từng ô, Tìm field; nút ↗ mở bản ghi trên ô lookup của dữ liệu nguồn.",
-    "Sửa lỗi lookup chọn nhiều giá trị hiện \"(null)\" trong màn hình thêm / cập nhật.",
-    "Nút \"Mở liên kết\" hiện lại trên các màn hình quản trị biểu mẫu."
+    "Cập nhật ngay trong extension (Chrome, Edge): chọn thư mục đã cài một lần, extension tự tải, giải nén và ghi đè. Riêng lần lên 1.2.0 này vẫn giải nén tay.",
+    "Sửa \"Hiện field ẩn\": field bị ẩn theo cấu hình hiển thị của bước (ví dụ bảng đính kèm) nay đã hiện ra.",
+    "Thông báo bản mới gọn hơn, tắt thì chữ NEW cũng mất; tiêu đề panel có số phiên bản và nút cập nhật.",
+    "\"Sắp xếp\": kéo đổi vị trí cả các nhóm; sửa lỗi kéo thả bị kẹt. Nhóm \"Điền dữ liệu\" chuyển xuống dưới \"Quản trị\"."
   ]
 }
