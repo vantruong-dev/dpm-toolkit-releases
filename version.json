@@ -1,10 +1,8 @@
 {
-  "version": "1.3.0",
-  "date": "2026-12-18",
-  "url": "https://github.com/vantruong-dev/dpm-toolkit-releases/releases/tag/v1.3.0",
+  "version": "1.4.0",
+  "date": "2026-12-19",
+  "url": "https://github.com/vantruong-dev/dpm-toolkit-releases/releases/tag/v1.4.0",
   "notes": [
-    "Bảng chi tiết hiển thị dạng bảng tính (spreadsheet): tên field trên tiêu đề bảng và trên từng cột, kể cả khi cuộn ngang.",
-    "Nút \"Mở liên kết\" có trên tiêu đề các bảng này, ở cả màn hình xem và màn hình sửa.",
-    "Cột chỉ có tên khi biểu mẫu cho biết cột đó là field nào, hoặc tiêu đề cột trùng tên field."
+    "Admin, \"Chỉnh sửa tổng hợp detail\": thêm công tắc Form | Text cho \"Điều kiện lọc\". Chuyển sang Text để xem và sửa điều kiện dạng JSON theo field key / code, hoặc dán sang Details khác rồi chuyển lại Form: các field cùng key / code được tự map vào bảng điều kiện (chưa lưu cho đến khi bấm Lưu). Bật công tắc bằng nút trong nhóm Admin Designer."
   ]
 }
